@@ -1,0 +1,331 @@
+---
+const testimonials = [
+  {
+    name: "Carlos Mendoza",
+    text: "Excelente gimnasio, las instalaciones son de primera y los entrenadores muy profesionales. He visto resultados increíbles en solo 3 meses.",
+    rating: 5,
+    image: "👨‍💼"
+  },
+  {
+    name: "María García",
+    text: "Me encanta el ambiente y la limpieza. Los protocolos de bioseguridad son impecables. Es el mejor gimnasio de Arequipa sin duda.",
+    rating: 5,
+    image: "👩‍💼"
+  },
+  {
+    name: "Roberto Silva",
+    text: "Las máquinas americanas son de lo mejor que he probado. El espacio es amplio y nunca está demasiado lleno. Totalmente recomendado.",
+    rating: 5,
+    image: "🧑‍💻"
+  },
+  {
+    name: "Ana Flores",
+    text: "Los entrenadores personalizados me ayudaron a alcanzar mis metas. El ambiente es motivador y exclusivo. ¡Vale cada sol invertido!",
+    rating: 5,
+    image: "👩‍🎓"
+  },
+  {
+    name: "Diego Ramírez",
+    text: "Increíble experiencia desde el primer día. Las instalaciones son de nivel internacional y el personal es súper atento.",
+    rating: 5,
+    image: "🧑‍⚕️"
+  }
+];
+---
+
+<section class="testimonials-section" id="testimonios">
+  <div class="container">
+    <div class="section-title">
+      <h2>Lo Que Dicen Nuestros Clientes</h2>
+      <p>Testimonios reales de nuestra comunidad fitness</p>
+    </div>
+
+    <div class="testimonials-carousel">
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="testimonials-container">
+        <div class="testimonials-track" id="testimonialsTrack">
+          {testimonials.map((testimonial) => (
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-avatar">{testimonial.image}</div>
+                <div class="testimonial-info">
+                  <h4>{testimonial.name}</h4>
+                  <div class="rating">
+                    {[...Array(testimonial.rating)].map(() => (
+                      <span class="star">⭐</span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+              <p class="testimonial-text">"{testimonial.text}"</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <button class="carousel-btn next" id="nextBtn" aria-label="Siguiente">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+</section>
+
+<style>
+  .testimonials-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 80px 0;
+  }
+
+  .section-title p {
+    color: var(--color-text-light);
+    margin-top: 10px;
+  }
+
+  .testimonials-carousel {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    z-index: 10;
+  }
+
+  .carousel-btn:hover {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+  }
+
+  .carousel-btn svg {
+    stroke: currentColor;
+  }
+
+  .carousel-btn.prev {
+    left: -60px;
+  }
+
+  .carousel-btn.next {
+    right: -60px;
+  }
+
+  .testimonials-container {
+    overflow: hidden;
+    border-radius: 20px;
+  }
+
+  .testimonials-track {
+    display: flex;
+    transition: transform 0.5s ease;
+  }
+
+  .testimonial-card {
+    min-width: 100%;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .testimonial-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+  }
+
+  .testimonial-avatar {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+
+  .testimonial-info h4 {
+    color: var(--color-dark);
+    margin-bottom: 5px;
+    font-size: 1.3rem;
+  }
+
+  .rating {
+    display: flex;
+    gap: 3px;
+  }
+
+  .star {
+    font-size: 16px;
+  }
+
+  .testimonial-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text);
+    font-style: italic;
+  }
+
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ddd;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .dot.active {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    width: 30px;
+    border-radius: 6px;
+  }
+
+  @media (max-width: 1024px) {
+    .carousel-btn.prev {
+      left: -25px;
+    }
+
+    .carousel-btn.next {
+      right: -25px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .testimonials-section {
+      padding: 50px 0;
+    }
+
+    .carousel-btn {
+      width: 40px;
+      height: 40px;
+    }
+
+    .carousel-btn.prev {
+      left: 10px;
+    }
+
+    .carousel-btn.next {
+      right: 10px;
+    }
+
+    .testimonial-card {
+      padding: 30px 20px;
+    }
+
+    .testimonial-avatar {
+      width: 60px;
+      height: 60px;
+      font-size: 28px;
+    }
+
+    .testimonial-text {
+      font-size: 1rem;
+    }
+  }
+</style>
+
+<script>
+  let currentSlide = 0;
+  const track = document.getElementById('testimonialsTrack');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const dotsContainer = document.getElementById('carouselDots');
+  const totalSlides = track?.children.length || 0;
+
+  // Create dots
+  for (let i = 0; i < totalSlides; i++) {
+    const dot = document.createElement('div');
+    dot.classList.add('dot');
+    if (i === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsContainer?.appendChild(dot);
+  }
+
+  const dots = document.querySelectorAll('.dot');
+
+  function updateCarousel() {
+    if (track) {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+    
+    dots.forEach((dot, index) => {
+      dot.classList.toggle('active', index === currentSlide);
+    });
+  }
+
+  function goToSlide(index: number) {
+    currentSlide = index;
+    updateCarousel();
+  }
+
+  function nextSlide() {
+    currentSlide = (currentSlide + 1) % totalSlides;
+    updateCarousel();
+  }
+
+  function prevSlide() {
+    currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+    updateCarousel();
+  }
+
+  nextBtn?.addEventListener('click', nextSlide);
+  prevBtn?.addEventListener('click', prevSlide);
+
+  // Auto-advance every 5 seconds
+  setInterval(nextSlide, 5000);
+
+  // Touch support for mobile
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  track?.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+  });
+
+  track?.addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+  });
+
+  function handleSwipe() {
+    if (touchStartX - touchEndX > 50) {
+      nextSlide();
+    }
+    if (touchEndX - touchStartX > 50) {
+      prevSlide();
+    }
+  }
+</script>

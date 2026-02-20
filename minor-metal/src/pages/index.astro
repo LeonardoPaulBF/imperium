@@ -1,0 +1,836 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Testimonials from '../components/Testimonials.astro';
+---
+
+<Layout title="Imperium Fitness - El Gimnasio Más Exclusivo de Arequipa">
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-background">
+      <img src="/images/fondo_portada.jpg" alt="Imperium Fitness" class="hero-bg-image" />
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <!-- BPM Heart Animation -->
+    <div class="bpm-indicator">
+      <div class="heart-container">
+        <svg class="heart-icon" viewBox="0 0 24 24" width="40" height="40" fill="#E3B448">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+      </div>
+      <div class="bpm-text">
+        <span class="bpm-number" id="bpmNumber">120</span>
+        <span class="bpm-label">BPM</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="container">
+        <h1 class="hero-title fade-in-up">ÚNETE AL GIMNASIO MÁS EXCLUSIVO DE AREQUIPA</h1>
+        <br>
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+        <div class="hero-features fade-in-up" style="animation-delay: 0.4s;">
+          <div class="feature-badge">
+            <img src="/images/promocion.jpg" alt="Máquinas" class="badge-img">
+            <span>Máquinas Americanas</span>
+          </div>
+          <div class="feature-badge">
+            <img src="/images/Foto_dueño.jpg" alt="Entrenadores" class="badge-img">
+            <span>Entrenadores Pro</span>
+          </div>
+          <div class="feature-badge">
+            <img src="/images/Foto_grupal.jpg" alt="Espacios" class="badge-img">
+            <span>Espacios Amplios</span>
+          </div>
+          <div class="feature-badge">
+            <img src="/images/promocion2.jpg" alt="Bioseguridad" class="badge-img">
+            <span>Bioseguridad</span>
+          </div>
+        </div>
+        <div class="hero-cta fade-in-up" style="animation-delay: 0.6s;">
+          <a href="/contacto" class="btn btn-primary btn-large">Inicia Tu Transformación</a>
+          <a href="#servicios" class="btn btn-secondary btn-large">Ver Servicios</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="sobre-nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image loading">
+          <img src="/images/Foto_grupal.jpg" alt="Equipo Imperium Fitness" class="about-img">
+        </div>
+        <div class="about-content loading">
+          <h2>Somos Imperium Fitness</h2>
+          <p class="lead">Un gimnasio de capacitación y desarrollo del bienestar humano</p>
+          <p>
+            Contamos con los <strong>mejores servicios fitness</strong>, máquinas americanas de última generación,
+            entrenadores profesionales altamente capacitados, espacios amplios y cómodos, además de
+            estrictos protocolos de bioseguridad para tu tranquilidad.
+          </p>
+          <p>
+            Nuestro compromiso es brindarte una experiencia fitness exclusiva y de alto nivel,
+            donde podrás alcanzar tus objetivos en un ambiente motivador y profesional.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-number" data-target="500">0</span>
+              <span class="stat-label">Clientes Activos</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span>
+              <span class="stat-label">Años de Experiencia</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-label">Entrenadores</span>
+            </div>
+          </div>
+          <a href="/nosotros" class="btn btn-primary">Conoce Más</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="servicios">
+    <div class="container">
+      <div class="section-title">
+        <h2>Nuestros Servicios</h2>
+        <p>Todo lo que necesitas para tu transformación física</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card loading">
+          <div class="service-icon">
+            <img src="/images/promocion.jpg" alt="Pesas" class="service-img">
+          </div>
+          <h3>Entrenamiento con Pesas</h3>
+          <p>Máquinas americanas de última generación para desarrollo muscular óptimo</p>
+        </div>
+        <div class="service-card loading" style="animation-delay: 0.1s;">
+          <div class="service-icon">
+            <img src="/images/promocion2.jpg" alt="Functional" class="service-img">
+          </div>
+          <h3>Functional Training</h3>
+          <p>Ejercicios funcionales para mejorar tu rendimiento en actividades diarias</p>
+        </div>
+        <div class="service-card loading" style="animation-delay: 0.2s;">
+          <div class="service-icon">
+            <img src="/images/Foto_grupal.jpg" alt="Cardio" class="service-img">
+          </div>
+          <h3>Zona de Cardio</h3>
+          <p>Equipos cardiovasculares modernos para mejorar tu resistencia</p>
+        </div>
+        <div class="service-card loading" style="animation-delay: 0.3s;">
+          <div class="service-icon">
+            <img src="/images/Foto_dueño.jpg" alt="Entrenador" class="service-img">
+          </div>
+          <h3>Entrenamiento Personal</h3>
+          <p>Programas personalizados con entrenadores certificados</p>
+        </div>
+        <div class="service-card loading" style="animation-delay: 0.4s;">
+          <div class="service-icon">
+            <img src="/images/Foto_grupal.jpg" alt="Clases" class="service-img">
+          </div>
+          <h3>Clases Grupales</h3>
+          <p>Variedad de clases para todos los niveles y objetivos</p>
+        </div>
+        <div class="service-card loading" style="animation-delay: 0.5s;">
+          <div class="service-icon">
+            <img src="/images/promocion.jpg" alt="Vestuarios" class="service-img">
+          </div>
+          <h3>Vestuarios Premium</h3>
+          <p>Instalaciones limpias y cómodas con todos los servicios</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section" id="galeria">
+    <div class="container">
+      <div class="section-title">
+        <h2>Nuestras Instalaciones</h2>
+        <p>Conoce nuestro gimnasio exclusivo</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item loading">
+          <img src="/images/promocion.jpg" alt="Área de Máquinas" class="gallery-img">
+          <div class="gallery-overlay">
+            <p>Área de Máquinas</p>
+          </div>
+        </div>
+        <div class="gallery-item loading" style="animation-delay: 0.1s;">
+          <img src="/images/promocion2.jpg" alt="Zona Cardio" class="gallery-img">
+          <div class="gallery-overlay">
+            <p>Zona Cardio</p>
+          </div>
+        </div>
+        <div class="gallery-item loading" style="animation-delay: 0.2s;">
+          <img src="/images/Foto_grupal.jpg" alt="Pesas Libres" class="gallery-img">
+          <div class="gallery-overlay">
+            <p>Equipo Imperium</p>
+          </div>
+        </div>
+        <div class="gallery-item loading" style="animation-delay: 0.3s;">
+          <img src="/images/Foto_dueño.jpg" alt="Entrenador" class="gallery-img">
+          <div class="gallery-overlay">
+            <p>Entrenamiento Personal</p>
+          </div>
+        </div>
+        <div class="gallery-item loading" style="animation-delay: 0.4s;">
+          <img src="/images/promocion.jpg" alt="Instalaciones" class="gallery-img">
+          <div class="gallery-overlay">
+            <p>Instalaciones</p>
+          </div>
+        </div>
+        <div class="gallery-item loading" style="animation-delay: 0.5s;">
+          <img src="/images/promocion2.jpg" alt="Ambiente" class="gallery-img">
+          <div class="gallery-overlay">
+            <p>Ambiente Profesional</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top: 40px;">
+        <a href="/galeria" class="btn btn-primary">Ver Más Fotos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <Testimonials />
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>¿Listo Para Transformar Tu Vida?</h2>
+        <p>Únete a la comunidad fitness más exclusiva de Arequipa</p>
+        <div class="cta-buttons">
+          <a href="/contacto" class="btn btn-primary btn-large">Agenda Tu Visita</a>
+          <a href="https://wa.me/51980888031" class="btn btn-secondary btn-large" target="_blank">
+            Contáctanos por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  /* Hero Section */
+  .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: 70px;
+  }
+
+  .hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  .hero-bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(26, 26, 26, 0.85) 0%,
+      rgba(101, 174, 218, 0.3) 50%,
+      rgba(26, 26, 26, 0.85) 100%
+    );
+  }
+
+  /* BPM Indicator */
+  .bpm-indicator {
+    position: absolute;
+    top: 120px;
+    right: 40px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 20px 30px;
+    border-radius: 60px;
+    border: 2px solid rgba(227, 180, 72, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+
+  .heart-container {
+    position: relative;
+  }
+
+  .heart-icon {
+    animation: heartbeat 1.2s ease-in-out infinite;
+    filter: drop-shadow(0 0 8px rgba(227, 180, 72, 0.6));
+  }
+
+  @keyframes heartbeat {
+    0%, 100% {
+      transform: scale(1);
+    }
+    10%, 30% {
+      transform: scale(1.15);
+    }
+    20%, 40% {
+      transform: scale(1);
+    }
+  }
+
+  .bpm-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+  }
+
+  .bpm-number {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1;
+    background: linear-gradient(135deg, #E3B448, #7AE5A1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bpm-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #E3B448;
+    letter-spacing: 2px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(circle at 20% 50%, rgba(101, 174, 218, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 50%, rgba(145, 101, 218, 0.15) 0%, transparent 50%);
+    animation: pulseGradient 8s ease-in-out infinite;
+    z-index: 1;
+  }
+
+  @keyframes pulseGradient {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 20px;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 900;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #65AEDA, #7AE5A1, #E3B448);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 2px 10px rgba(101, 174, 218, 0.5));
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    margin-bottom: 40px;
+    color: #ddd;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .feature-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .feature-badge:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-3px);
+  }
+
+  .badge-icon {
+    font-size: 24px;
+  }
+
+  .badge-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .hero-cta {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .btn-large {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    animation: bounce 2s infinite;
+    cursor: pointer;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-10px); }
+  }
+
+  /* About Section */
+  .about-section {
+    padding: 100px 0;
+    background: white;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-image {
+    text-align: center;
+  }
+
+  .about-img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    object-fit: cover;
+  }
+
+  .image-placeholder {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 20px;
+    padding: 60px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  }
+
+  .about-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: var(--color-dark);
+  }
+
+  .lead {
+    font-size: 1.3rem;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+
+  .about-content p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: var(--color-text);
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 40px 0;
+  }
+
+  .stat-item {
+    text-align: center;
+  }
+
+  .stat-number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .stat-label {
+    display: block;
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+    margin-top: 5px;
+  }
+
+  /* Services Section */
+  .services-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+
+  .service-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  }
+
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  .service-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+  }
+
+  .service-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    display: block;
+    border: 4px solid var(--color-primary);
+    box-shadow: 0 8px 24px rgba(101, 174, 218, 0.3);
+  }
+
+  .service-card h3 {
+    color: var(--color-dark);
+    margin-bottom: 15px;
+  }
+
+  .service-card p {
+    color: var(--color-text-light);
+    line-height: 1.6;
+  }
+
+  /* Gallery Section */
+  .gallery-section {
+    padding: 100px 0;
+    background: white;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, #e9ecef, #f8f9fa);
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  }
+
+  .gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item:hover .gallery-img {
+    transform: scale(1.1);
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    padding: 20px;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item:hover .gallery-overlay {
+    transform: translateY(0);
+  }
+
+  .gallery-overlay p {
+    color: white;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .gallery-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: var(--color-text-light);
+  }
+
+  .gallery-placeholder span {
+    font-size: 4rem;
+    margin-bottom: 10px;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+
+  .cta-content p {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .text-center {
+    text-align: center;
+  }
+
+  /* Responsive */
+  @media (max-width: 968px) {
+    .hero {
+      margin-top: 60px;
+      min-height: 600px;
+    }
+
+    .bpm-indicator {
+      top: 90px;
+      right: 20px;
+      padding: 15px 20px;
+      gap: 10px;
+    }
+
+    .bpm-number {
+      font-size: 2rem;
+    }
+
+    .heart-icon {
+      width: 32px;
+      height: 32px;
+    }
+
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .stats-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .hero-features {
+      gap: 10px;
+    }
+
+    .feature-badge {
+      padding: 10px 16px;
+      font-size: 0.9rem;
+    }
+
+    .cta-content h2 {
+      font-size: 2rem;
+    }
+
+    .services-grid,
+    .gallery-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-cta {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .btn-large {
+      width: 100%;
+    }
+  }
+</style>
+
+<script>
+  // BPM Animation
+  const bpmNumber = document.getElementById('bpmNumber');
+  let currentBPM = 120;
+  let increasing = true;
+
+  function animateBPM() {
+    if (increasing) {
+      currentBPM += Math.random() * 2;
+      if (currentBPM >= 140) increasing = false;
+    } else {
+      currentBPM -= Math.random() * 2;
+      if (currentBPM <= 110) increasing = true;
+    }
+    
+    if (bpmNumber) {
+      bpmNumber.textContent = Math.floor(currentBPM).toString();
+    }
+  }
+
+  setInterval(animateBPM, 800);
+
+  // Intersection Observer for animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -100px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('loaded');
+        entry.target.classList.remove('loading');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.loading').forEach(el => {
+    observer.observe(el);
+  });
+
+  // Counter animation for stats
+  function animateCounter(element: HTMLElement) {
+    const target = parseInt(element.getAttribute('data-target') || '0');
+    const duration = 2000;
+    const step = target / (duration / 16);
+    let current = 0;
+
+    const updateCounter = () => {
+      current += step;
+      if (current < target) {
+        element.textContent = Math.floor(current).toString() + '+';
+        requestAnimationFrame(updateCounter);
+      } else {
+        element.textContent = target.toString() + '+';
+      }
+    };
+
+    updateCounter();
+  }
+
+  const statObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const statNumbers = entry.target.querySelectorAll('.stat-number');
+        statNumbers.forEach(stat => {
+          animateCounter(stat as HTMLElement);
+        });
+        statObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  const statsGrid = document.querySelector('.stats-grid');
+  if (statsGrid) {
+    statObserver.observe(statsGrid);
+  }
+
+  // Smooth scroll for hero scroll button
+  const heroScroll = document.querySelector('.hero-scroll');
+  if (heroScroll) {
+    heroScroll.addEventListener('click', () => {
+      document.querySelector('.about-section')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+</script>

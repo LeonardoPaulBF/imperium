@@ -1,0 +1,441 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const services = [
+  {
+    title: "Entrenamiento con Pesas",
+    icon: "/images/promocion.jpg",
+    description: "Acceso a máquinas americanas de última generación y pesas libres para desarrollo muscular óptimo.",
+    features: [
+      "Máquinas de alta calidad",
+      "Zona de pesas libres completa",
+      "Equipamiento profesional",
+      "Mantenimiento constante"
+    ]
+  },
+  {
+    title: "Functional Training",
+    icon: "/images/promocion2.jpg",
+    description: "Área especializada para entrenamiento funcional que mejora tu rendimiento en actividades diarias.",
+    features: [
+      "Equipamiento especializado",
+      "Circuitos de entrenamiento",
+      "Trabajo de movilidad",
+      "Entrenadores especializados"
+    ]
+  },
+  {
+    title: "Zona de Cardio",
+    icon: "/images/Foto_grupal.jpg",
+    description: "Equipos cardiovasculares modernos para mejorar tu resistencia y salud cardiovascular.",
+    features: [
+      "Cintas de correr profesionales",
+      "Bicicletas estáticas",
+      "Elípticas y steppers",
+      "Monitores de frecuencia cardíaca"
+    ]
+  },
+  {
+    title: "Entrenamiento Personal",
+    icon: "/images/Foto_dueño.jpg",
+    description: "Programas personalizados diseñados específicamente para tus objetivos con entrenadores certificados.",
+    features: [
+      "Evaluación inicial completa",
+      "Plan personalizado",
+      "Seguimiento constante",
+      "Asesoría nutricional básica"
+    ]
+  },
+  {
+    title: "Clases Grupales",
+    icon: "/images/Foto_grupal.jpg",
+    description: "Variedad de clases dirigidas por instructores profesionales para todos los niveles.",
+    features: [
+      "Horarios flexibles",
+      "Diferentes modalidades",
+      "Grupos reducidos",
+      "Ambiente motivador"
+    ]
+  },
+  {
+    title: "Vestuarios Premium",
+    icon: "/images/promocion.jpg",
+    description: "Instalaciones limpias y cómodas con todos los servicios necesarios para tu comodidad.",
+    features: [
+      "Duchas individuales",
+      "Lockers de seguridad",
+      "Limpieza constante",
+      "Protocolos de bioseguridad"
+    ]
+  }
+];
+---
+
+<Layout title="Servicios - Imperium Fitness" description="Descubre todos los servicios que Imperium Fitness tiene para ofrecerte">
+  <section class="services-hero">
+    <div class="container">
+      <h1>Nuestros Servicios</h1>
+      <p>Todo lo que necesitas para alcanzar tus objetivos fitness</p>
+    </div>
+  </section>
+
+  <section class="services-intro">
+    <div class="container">
+      <div class="intro-content">
+        <h2>Servicios de Primera Clase</h2>
+        <p>
+          En Imperium Fitness ofrecemos una experiencia fitness completa con equipamiento de última generación,
+          entrenadores profesionales y un ambiente exclusivo diseñado para tu éxito.
+        </p>
+        <p>
+          Nuestras instalaciones cuentan con los mejores servicios y protocolos de bioseguridad
+          para garantizar tu seguridad y comodidad en todo momento.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-detail">
+    <div class="container">
+      <div class="services-grid-detail">
+        {services.map((service, index) => (
+          <div class="service-detail-card loading" style={`animation-delay: ${index * 0.1}s;`}>
+            <div class="service-header">
+              <div class="service-icon-large">
+                <img src={service.icon} alt={service.title} class="service-icon-img">
+              </div>
+              <h3>{service.title}</h3>
+            </div>
+            <p class="service-description">{service.description}</p>
+            <ul class="service-features">
+              {service.features.map((feature) => (
+                <li>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="amenities-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Comodidades Adicionales</h2>
+        <p>Todo pensado para tu conveniencia</p>
+      </div>
+      <div class="amenities-grid">
+        <div class="amenity-card loading">
+          <img src="/images/promocion2.jpg" alt="Bioseguridad" class="amenity-img">
+          <h4>Protocolos de Bioseguridad</h4>
+          <p>Medidas estrictas de limpieza y desinfección</p>
+        </div>
+        <div class="amenity-card loading" style="animation-delay: 0.1s;">
+          <span class="amenity-icon">💳</span>
+          <h4>Múltiples Formas de Pago</h4>
+          <p>Tarjetas, NFC y efectivo</p>
+        </div>
+        <div class="amenity-card loading" style="animation-delay: 0.2s;">
+          <span class="amenity-icon">📱</span>
+          <h4>WiFi Gratis</h4>
+          <p>Conexión de alta velocidad</p>
+        </div>
+        <div class="amenity-card loading" style="animation-delay: 0.3s;">
+          <span class="amenity-icon">🅿️</span>
+          <h4>Estacionamiento</h4>
+          <p>Espacio disponible para clientes</p>
+        </div>
+        <div class="amenity-card loading" style="animation-delay: 0.4s;">
+          <img src="/images/promocion.jpg" alt="Higiene" class="amenity-img">
+          <h4>Productos de Higiene</h4>
+          <p>Jabón, toallas y más</p>
+        </div>
+        <div class="amenity-card loading" style="animation-delay: 0.5s;">
+          <span class="amenity-icon">❄️</span>
+          <h4>Climatización</h4>
+          <p>Temperatura confortable todo el año</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>¿Listo para Empezar?</h2>
+        <p>Ven a conocer nuestras instalaciones y descubre todo lo que tenemos para ti</p>
+        <div class="cta-buttons">
+          <a href="/contacto" class="btn btn-primary btn-large">Agenda Tu Visita</a>
+          <a href="https://wa.me/51980888031" class="btn btn-secondary btn-large" target="_blank">
+            Consulta por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .services-hero {
+    background: linear-gradient(135deg, var(--color-secondary), var(--color-primary));
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    margin-top: 70px;
+  }
+
+  .services-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+  }
+
+  .services-hero p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+  }
+
+  .services-intro {
+    padding: 80px 0;
+    background: white;
+    text-align: center;
+  }
+
+  .intro-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .intro-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--color-dark);
+  }
+
+  .intro-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-bottom: 20px;
+  }
+
+  .services-detail {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  }
+
+  .services-grid-detail {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+  }
+
+  .service-detail-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+  }
+
+  .service-detail-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  .service-header {
+    text-align: center;
+    margin-bottom: 25px;
+  }
+
+  .service-icon-large {
+    font-size: 5rem;
+    margin-bottom: 20px;
+  }
+
+  .service-icon-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--color-primary);
+    box-shadow: 0 10px 30px rgba(101, 174, 218, 0.3);
+    margin: 0 auto;
+    display: block;
+  }
+
+  .service-header h3 {
+    font-size: 1.8rem;
+    color: var(--color-dark);
+    margin-bottom: 15px;
+  }
+
+  .service-description {
+    color: var(--color-text-light);
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .service-features {
+    list-style: none;
+  }
+
+  .service-features li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    color: var(--color-text);
+  }
+
+  .service-features svg {
+    color: var(--color-accent-green);
+    flex-shrink: 0;
+  }
+
+  .amenities-section {
+    padding: 80px 0;
+    background: white;
+  }
+
+  .amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+
+  .amenity-card {
+    text-align: center;
+    padding: 35px 25px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+  }
+
+  .amenity-card:hover {
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+  }
+
+  .amenity-icon {
+    font-size: 3.5rem;
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  .amenity-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    display: block;
+    border: 3px solid var(--color-primary);
+    box-shadow: 0 5px 15px rgba(101, 174, 218, 0.2);
+  }
+
+  .amenity-card h4 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+  }
+
+  .amenity-card p {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+  }
+
+  .cta-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+
+  .cta-content p {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    opacity: 0.9;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .btn-large {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+  }
+
+  @media (max-width: 968px) {
+    .services-hero {
+      padding: 100px 0 60px;
+      margin-top: 60px;
+    }
+
+    .services-hero h1 {
+      font-size: 2.5rem;
+    }
+
+    .services-grid-detail {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-content h2 {
+      font-size: 2rem;
+    }
+
+    .amenities-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .services-hero h1 {
+      font-size: 2rem;
+    }
+
+    .cta-buttons {
+      flex-direction: column;
+    }
+
+    .btn-large {
+      width: 100%;
+    }
+  }
+</style>
+
+<script>
+  // Intersection Observer for animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('loaded');
+        entry.target.classList.remove('loading');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.loading').forEach(el => {
+    observer.observe(el);
+  });
+</script>

@@ -1,0 +1,475 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Galería - Imperium Fitness" description="Conoce las instalaciones de Imperium Fitness, el gimnasio más exclusivo de Arequipa">
+  <section class="gallery-hero">
+    <div class="container">
+      <h1>Galería</h1>
+      <p>Conoce nuestras instalaciones de clase mundial</p>
+    </div>
+  </section>
+
+  <section class="gallery-main">
+    <div class="container">
+      <div class="gallery-categories">
+        <button class="category-btn active" data-category="all">Todas</button>
+        <button class="category-btn" data-category="maquinas">Máquinas</button>
+        <button class="category-btn" data-category="cardio">Cardio</button>
+        <button class="category-btn" data-category="funcional">Funcional</button>
+        <button class="category-btn" data-category="instalaciones">Instalaciones</button>
+      </div>
+
+      <div class="gallery-grid-main">
+        <!-- Área de Máquinas -->
+        <div class="gallery-item-main" data-category="maquinas">
+          <div class="gallery-placeholder-main">
+            <span>🏋️</span>
+            <h3>Área de Máquinas</h3>
+            <p>Máquinas americanas de última generación</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Zona Cardio -->
+        <div class="gallery-item-main" data-category="cardio">
+          <div class="gallery-placeholder-main">
+            <span>🏃</span>
+            <h3>Zona de Cardio</h3>
+            <p>Equipos cardiovasculares modernos</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Pesas Libres -->
+        <div class="gallery-item-main" data-category="maquinas">
+          <div class="gallery-placeholder-main">
+            <span>💪</span>
+            <h3>Pesas Libres</h3>
+            <p>Zona completa de peso libre</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Functional Training -->
+        <div class="gallery-item-main" data-category="funcional">
+          <div class="gallery-placeholder-main">
+            <span>🤸</span>
+            <h3>Functional Training</h3>
+            <p>Área especializada para entrenamiento funcional</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Vestuarios -->
+        <div class="gallery-item-main" data-category="instalaciones">
+          <div class="gallery-placeholder-main">
+            <span>🚿</span>
+            <h3>Vestuarios Premium</h3>
+            <p>Instalaciones limpias y modernas</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Recepción -->
+        <div class="gallery-item-main" data-category="instalaciones">
+          <div class="gallery-placeholder-main">
+            <span>🏢</span>
+            <h3>Recepción</h3>
+            <p>Atención profesional y personalizada</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Zona de Estiramiento -->
+        <div class="gallery-item-main" data-category="funcional">
+          <div class="gallery-placeholder-main">
+            <span>🧘</span>
+            <h3>Zona de Estiramiento</h3>
+            <p>Espacio para calentamiento y flexibilidad</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Equipamiento -->
+        <div class="gallery-item-main" data-category="maquinas">
+          <div class="gallery-placeholder-main">
+            <span>⚙️</span>
+            <h3>Equipamiento Pro</h3>
+            <p>Tecnología de punta para tus entrenamientos</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Ambiente -->
+        <div class="gallery-item-main" data-category="instalaciones">
+          <div class="gallery-placeholder-main">
+            <span>✨</span>
+            <h3>Ambiente Exclusivo</h3>
+            <p>Espacios amplios y bien iluminados</p>
+          </div>
+          <div class="gallery-overlay">
+            <button class="view-btn">Ver Detalles</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="virtual-tour">
+    <div class="container">
+      <div class="tour-content">
+        <h2>¿Quieres Conocernos en Persona?</h2>
+        <p>Agenda una visita guiada y descubre por qué somos el gimnasio más exclusivo de Arequipa</p>
+        <div class="tour-buttons">
+          <a href="/contacto" class="btn btn-primary btn-large">Agendar Visita</a>
+          <a href="https://wa.me/51980888031?text=Hola,%20me%20gustaría%20agendar%20una%20visita" class="btn btn-secondary btn-large" target="_blank">
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Lo Que Nos Hace Únicos</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item loading">
+          <div class="feature-icon">🏆</div>
+          <h3>Equipamiento Premium</h3>
+          <p>Máquinas americanas importadas de la más alta calidad</p>
+        </div>
+        <div class="feature-item loading" style="animation-delay: 0.1s;">
+          <div class="feature-icon">🧼</div>
+          <h3>Limpieza Impecable</h3>
+          <p>Protocolos de limpieza y desinfección constante</p>
+        </div>
+        <div class="feature-item loading" style="animation-delay: 0.2s;">
+          <div class="feature-icon">🌟</div>
+          <h3>Ambiente Motivador</h3>
+          <p>Espacios diseñados para inspirar tu mejor versión</p>
+        </div>
+        <div class="feature-item loading" style="animation-delay: 0.3s;">
+          <div class="feature-icon">❄️</div>
+          <h3>Climatización</h3>
+          <p>Temperatura perfecta durante todo el año</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .gallery-hero {
+    background: linear-gradient(135deg, #9165DA, var(--color-accent-green));
+    color: white;
+    padding: 120px 0 80px;
+    text-align: center;
+    margin-top: 70px;
+  }
+
+  .gallery-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+  }
+
+  .gallery-hero p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+  }
+
+  .gallery-main {
+    padding: 80px 0;
+    background: white;
+  }
+
+  .gallery-categories {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+  }
+
+  .category-btn {
+    padding: 12px 30px;
+    border: 2px solid var(--color-primary);
+    background: white;
+    color: var(--color-primary);
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .category-btn:hover,
+  .category-btn.active {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: white;
+    border-color: transparent;
+  }
+
+  .gallery-grid-main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+  }
+
+  .gallery-item-main {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .gallery-item-main[data-hidden="true"] {
+    display: none;
+  }
+
+  .gallery-placeholder-main {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .gallery-placeholder-main span {
+    font-size: 5rem;
+    margin-bottom: 20px;
+  }
+
+  .gallery-placeholder-main h3 {
+    color: var(--color-dark);
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+  }
+
+  .gallery-placeholder-main p {
+    color: var(--color-text-light);
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(91, 155, 213, 0.9), rgba(145, 101, 218, 0.9));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .gallery-item-main:hover .gallery-overlay {
+    opacity: 1;
+  }
+
+  .gallery-item-main:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  }
+
+  .view-btn {
+    padding: 12px 30px;
+    background: white;
+    color: var(--color-primary);
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .view-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .virtual-tour {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--color-accent-yellow), #d4a23b);
+    text-align: center;
+  }
+
+  .tour-content h2 {
+    font-size: 3rem;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+  }
+
+  .tour-content p {
+    font-size: 1.3rem;
+    color: var(--color-text);
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .tour-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .btn-large {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+  }
+
+  .features-section {
+    padding: 80px 0;
+    background: white;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+
+  .feature-item {
+    text-align: center;
+    padding: 40px 30px;
+    background: #f8f9fa;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+  }
+
+  .feature-item:hover {
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+  }
+
+  .feature-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+  }
+
+  .feature-item h3 {
+    color: var(--color-primary);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+  }
+
+  .feature-item p {
+    color: var(--color-text-light);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 968px) {
+    .gallery-hero {
+      padding: 100px 0 60px;
+      margin-top: 60px;
+    }
+
+    .gallery-hero h1 {
+      font-size: 2.5rem;
+    }
+
+    .gallery-grid-main {
+      grid-template-columns: 1fr;
+    }
+
+    .tour-content h2 {
+      font-size: 2rem;
+    }
+
+    .tour-buttons {
+      flex-direction: column;
+    }
+
+    .btn-large {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .gallery-hero h1 {
+      font-size: 2rem;
+    }
+
+    .category-btn {
+      padding: 10px 20px;
+      font-size: 0.9rem;
+    }
+  }
+</style>
+
+<script>
+  // Category filter
+  const categoryBtns = document.querySelectorAll('.category-btn');
+  const galleryItems = document.querySelectorAll('.gallery-item-main');
+
+  categoryBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Remove active class from all buttons
+      categoryBtns.forEach(b => b.classList.remove('active'));
+      // Add active class to clicked button
+      btn.classList.add('active');
+
+      const category = btn.getAttribute('data-category');
+
+      // Filter gallery items
+      galleryItems.forEach(item => {
+        const itemCategory = item.getAttribute('data-category');
+        if (category === 'all' || itemCategory === category) {
+          item.setAttribute('data-hidden', 'false');
+          item.style.display = 'block';
+        } else {
+          item.setAttribute('data-hidden', 'true');
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Intersection Observer for animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('loaded');
+        entry.target.classList.remove('loading');
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.loading').forEach(el => {
+    observer.observe(el);
+  });
+</script>
